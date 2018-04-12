@@ -1,6 +1,6 @@
 目录           
-[IDEA常用快捷键](http://baidu.com)        
-[Git操作](http://baidu.com)     
-[微信网页授权](http://baidu.com)   
-[微信支付](http://baidu.com)        
+[IDEA常用快捷键](https://github.com/sqmax/springboot-project/wiki/IDEA%E5%B8%B8%E7%94%A8%E5%BF%AB%E6%8D%B7%E9%94%AE)      
+[Git操作](https://github.com/sqmax/springboot-project/wiki/Git%E6%93%8D%E4%BD%9C)       
+[微信网页授权](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E7%BD%91%E9%A1%B5%E6%8E%88%E6%9D%83)   
+[微信支付](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98)        
 RESTful API   
