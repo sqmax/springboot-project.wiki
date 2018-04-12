@@ -18,9 +18,11 @@ DELETE  用来删除资源
 
 --------------------  
 详情参考：   
-知乎热门话题：  
+* 知乎热门话题：  
 [RESTful](https://www.zhihu.com/topic/19579308/top-answers)   
-阮一峰的两篇文章：   
+* 阮一峰的两篇文章：   
 [理解RESTful架构](http://www.ruanyifeng.com/blog/2011/09/restful.html)   
-[RESTful API 设计指南](http://www.ruanyifeng.com/blog/2014/05/restful_api)   
+[RESTful API 设计指南](http://www.ruanyifeng.com/blog/2014/05/restful_api)      
+* Spring构建RESTful Web Service的GETTING STARTED教程:     
+[Building a RESTful Web Service](https://spring.io/guides/gs/rest-service/)
    
