@@ -1,8 +1,8 @@
-WebSocket是客户端和服务器端的一个通信,WebSoket分为客户端和服务端，所以我们两个端都要开发，前端的WebSocket在卖家订单管理界面的js代码里，会进行一个监听，一旦微信点餐的前端对服务端产生一个新的订单，服务端WebSocket就会对含有WebSocket的前端卖家订单管理界面发送消息，收到消息的前端就可以进行一系列的动作，如弹出提醒框、播放音乐等。
+WebSocket是客户端和服务器端的一个通信,WebSocket分为客户端和服务端，所以我们两个端都要开发，前端的WebSocket在卖家订单管理界面的js代码里，会进行一个监听，一旦微信点餐的前端对服务端产生一个新的订单，服务端WebSocket就会对含有WebSocket的前端卖家订单管理界面发送消息，收到消息的前端就可以进行一系列的动作，如弹出提醒框、播放音乐等。
 
-先是进行后端的开发  
+### 先是进行后端的开发  
       
-第一步 后端要引入对WebSocket的依赖
+第一步 要引入SpringBoot对WebSocket的依赖
 ```xml
 <dependency>
 	<groupId>org.springframework.boot</groupId>
@@ -34,18 +34,9 @@ public class OrderServiceImpl implements OrderService {
     private OrderDetailRepository orderDetailRepository;
 
     @Autowired
-    private OrderMasterRepository orderMasterRepository;
-
-    @Autowired
-    private PayService payService;
-
-    @Autowired
-    private PushMessageService pushMessageService;
-
-    @Autowired
     private WebSocket webSocket;
 	
-	    @Override
+    @Override
     @Transactional
     public OrderDTO create(OrderDTO orderDTO) {
 
@@ -202,10 +193,10 @@ public class WebSocket {
 
 最后我们来测试一下代码。
 
-我们用Postman这个工具代替前端微信点餐，向指定url发送一个如下的post请求。
-![](https://github.com/sqmax/springboot-project/tree/blog/pic/12.PNG)
-在前端的商家管理界面可以看到如下的效果：
-![](https://github.com/sqmax/springboot-project/tree/blog/pic/11.PNG)
+我们用Postman这个工具代替前端微信点餐，向指定url发送一个如下的post请求。               
+![](https://github.com/sqmax/springboot-project/blob/blog/pic/12.PNG)
+在前端的商家管理界面可以看到如下的效果：            
+![](https://github.com/sqmax/springboot-project/blob/blog/pic/11.PNG)
 
 
 
