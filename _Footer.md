@@ -1,1 +1,1 @@
-[微信点餐项目总结](https://github.com/sqmax/springboot-project)
+[微信点餐项目总结](https://github.com/sqmax/springboot-project)  [![GitHub stars](https://img.shields.io/github/stars/badges/shields.svg?style=social&label=Stars)](https://github.com/sqmax/springboot-project/stargazers)
