@@ -1,6 +1,6 @@
-下面是本项目中用到的以及我觉得比较常用功能的快捷键
+IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里输入keymap,弹出快捷键列表，鼠标点击右侧的搜索图标，就会弹出一个Find Shoutcut搜索框，输入一个快捷键，就会找到该快捷键对应的功能。
 
-## IDEA常用快捷键
+下面是本项目中用到的以及我觉得比较常用功能的快捷键。
 
 ### 编辑快捷键
 
@@ -82,4 +82,7 @@
 |Ctrl+Shift+Alt+S|打开当前项目的设置|
 |Shift+滚轮前后滚动|当前文件横向滚动|
 |Ctrl+`|Color theme,code style theme,key map等的切换|
+
+Win10系统下，Ctrl+Alt+上/下/左/右快捷键都被占用，解决办法，按Ctrl+Alt+F12,显示如下界面，在快捷键管理器列表可以看到这些被占用的快捷键，我们可以禁用这些快捷键，也可以重设。
+![](https://github.com/sqmax/springboot-project/blob/blog/pic/16.PNG)
 
