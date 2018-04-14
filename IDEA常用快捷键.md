@@ -21,6 +21,7 @@
 |:-|:-|
 |Ctrl+N|根据类名查找类文件|
 |Ctrl+F|在当前文件中查找一个字符串|
+|Ctrl+Shift+F|全局搜索（此快捷键被windows输入法占用，可以到Edit->find->find in path找到）|
 |Ctrl+H|显示当前类的继承关系|
 |Ctrl+R|在当前文件里进行文本替换|
 
@@ -80,4 +81,5 @@
 |Ctrl+Alt+S|打开IDEA的系统设置|
 |Ctrl+Shift+Alt+S|打开当前项目的设置|
 |Shift+滚轮前后滚动|当前文件横向滚动|
+|Ctrl+`|Color theme,code style theme,key map等的切换|
 
