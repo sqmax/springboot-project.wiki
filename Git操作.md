@@ -1,5 +1,5 @@
 ## 问题：视频中老师用到`git reset HEAD`命令，什么意思
-## 问题：视频中老师用了这个命令：`git checkout -b 5-4 5-4`,什么意思?
+## 问题：视频中老师用了这个命令：`git checkout -b 5-4 5-4` ，`git checkout 5-4`,什么意思?
 
 * 答：`git reset HEAD`命令是`git reset HEAD .`的缩写，执行这个命令，暂存区的目录树会被重写，被 HEAD指向的目录树所替换，但是工作区不受影响，如果要让工作区也被重写，可以加上--hard参数，即`git reset --hard HEAD`，也可以用`git checkout HEAD .`命令（下面对其有进一步的讲解）。再进一步，以上的HEAD都可以换成任意的commitid或tag，例如`git reset two`,暂存区内容将被标签为two的提交所重写，并且将HEAD指向two标签处的提交。
   >对于`git reset <commitid/tag/HEAD> <./file>`		  
@@ -12,6 +12,8 @@
 下面用一系列命令说明了这个过程。（为了便于演示，我之前已经在上面三次提交上分别打了one,two,three三个标签）     
 ![](https://github.com/sqmax/springboot-project/blob/blog/blog/pic/3.png)      
 
+`git checkout 5-4`,这个命令就非常常见了，就是切换分支，比如如果我这时在dev分支上，使用`git checkout 5-4`就是从`dev`分支切换到已经存在的`5-4`分支上。
+还有我们常见的`git checkout -b dev`,如果这时处于`master`分支上，这个命令的意思就是，从master分支的`HEAD`指向处创建一个新的分支`dev`。    
 下面写一些我对相关命令的探究，主要结合了菜鸟教程，廖雪峰Git教程，并加入了自己的理解和实验。   
 
 ### Git工作区，暂存区和版本库
