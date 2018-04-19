@@ -164,7 +164,7 @@ int stockNum = stock.get(productId);
 ```
 优点：
 1. 支持分布式。
-2. 可以更细粒度的控制。
+2. 可以更细粒度的控制（秒杀同一种商品才会加锁，而不同的商品可以同时访问这个方法，不会同步）。
 
 
 [redis官网](https://redis.io/)，查看命令含义[try redis](http://try.redis.io/)。
