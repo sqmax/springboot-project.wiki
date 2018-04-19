@@ -1,6 +1,6 @@
 目录     
 [REST,RESTful API是什么](https://github.com/sqmax/springboot-project/wiki/REST,RESTfulAPI%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)         
-[IDEA使用小技巧](https://github.com/sqmax/springboot-project/wiki/IDEA%E4%BD%BF%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)      
+[IDEA使用小技巧](https://github.com/sqmax/springboot-project/wiki/IDEA%E5%B8%B8%E7%94%A8%E5%BF%AB%E6%8D%B7%E9%94%AE)      
 [Git操作](https://github.com/sqmax/springboot-project/wiki/Git%E6%93%8D%E4%BD%9C)       
 [微信网页授权](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E7%BD%91%E9%A1%B5%E6%8E%88%E6%9D%83)   
 [微信支付](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98)        
@@ -9,6 +9,6 @@
 [微信模板消息发送](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E6%A8%A1%E6%9D%BF%E6%B6%88%E6%81%AF%E5%8F%91%E9%80%81)       
 [Spring AOP实现身份验证](https://github.com/sqmax/springboot-project/wiki/Spring-AOP%E5%AE%9E%E7%8E%B0%E8%BA%AB%E4%BB%BD%E9%AA%8C%E8%AF%81)     
 [统一异常处理](https://github.com/sqmax/springboot-project/wiki/%E7%BB%9F%E4%B8%80%E5%BC%82%E5%B8%B8%E5%A4%84%E7%90%86)   
-[WebSocket消息推送](https://github.com/sqmax/springboot-project/wiki/WebSocket%E6%B6%88%E6%81%AF%E6%8E%A8%E9%80%81)
-[]()
-[]()
+[WebSocket消息推送](https://github.com/sqmax/springboot-project/wiki/WebSocket%E6%B6%88%E6%81%AF%E6%8E%A8%E9%80%81)     
+[日志的使用](https://github.com/sqmax/springboot-project/wiki/%E6%97%A5%E5%BF%97%E7%9A%84%E4%BD%BF%E7%94%A8)        
+[测压工具的使用和redis分布式锁](https://github.com/sqmax/springboot-project/wiki/%E6%B5%8B%E5%8E%8B%E5%B7%A5%E5%85%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8Credis%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)           
