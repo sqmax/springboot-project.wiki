@@ -8,7 +8,7 @@
 -t表示60秒，-c表示100个并发，它会在连续60秒内不停地发请求。     
 更详细的命令说明，见[官方文档](http://httpd.apache.org/docs/2.0/programs/ab.html)
 
-Apache安装方法：
+Apache ab安装方法：
 这里有一篇详细的安装方法：[https://blog.csdn.net/ahaaaaa/article/details/51514175](https://blog.csdn.net/ahaaaaa/article/details/51514175)
 
 注意：   
