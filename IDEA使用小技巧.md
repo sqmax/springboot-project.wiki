@@ -24,6 +24,7 @@ IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里�
 |Ctrl+F|在当前文件中查找一个字符串|
 |Ctrl+Shift+F|全局搜索（此快捷键被windows输入法占用，可以到Edit->find->find in path找到）|
 |Ctrl+H|显示当前类的继承关系|
+|Ctrl+Shift+Alt+U|以UML图的形式展示一个类的继承关系|
 |Ctrl+R|在当前文件里进行文本替换|
 
 ### 窗口导航快捷键
