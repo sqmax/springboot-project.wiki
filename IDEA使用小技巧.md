@@ -14,7 +14,7 @@ IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里�
 |Ctrl+ -|展开代码（比如我们的鼠标停留在一个很长的方法里，按Ctrl和-可以将该方法折叠）|
 |Ctrl+ +|折叠代码|
 |Ctrl+Shift+ -|折叠所有代码|
-|Ctrl+Shift+ -|展开所有代码|
+|Ctrl+Shift+ +|展开所有代码|
 
 ### 查找替换快捷键
 
