@@ -75,6 +75,7 @@ IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里�
 |Ctrl+B|进入光标所在的方法/变量的接口或定义处，等效于 Ctrl + 左键单击|
 |Alt+F7|查找光标所在的 方法 / 变量 / 类 被使用的地方|
 |Ctrl + Alt + F7|查找光标所在的 方法 / 变量 / 类 被使用的地方，用弹出框的方式找出来|
+|Ctrl+Alt+U|查看一个类的UML图，可以keymap里输入diagram查看相关的快捷键|
 
 ### 
 
