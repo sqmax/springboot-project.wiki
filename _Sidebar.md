@@ -14,7 +14,7 @@
 * [测压工具的使用和redis分布式锁](https://github.com/sqmax/springboot-project/wiki/%E6%B5%8B%E5%8E%8B%E5%B7%A5%E5%85%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8Credis%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)   
 * 分布式系统下的Session     
    * [分布式系统下Session管理不同方式的比较](https://github.com/sqmax/springboot-project/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8BSession%E7%AE%A1%E7%90%86)    
-   * [本项目对集中式管理Session的探讨](https://github.com/sqmax/springboot-project/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E7%9A%84Session%EF%BC%9F)       
+   * [本项目对集中式管理Session的探讨](https://github.com/sqmax/springboot-project/wiki/%E6%9C%AC%E9%A1%B9%E7%9B%AE%E5%AF%B9%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8BSession%E7%9A%84%E6%8E%A2%E8%AE%A8)       
 * [Redis实现缓存](https://github.com/sqmax/springboot-project/wiki/Redis%E5%AE%9E%E7%8E%B0%E7%BC%93%E5%AD%98)  
 
         
