@@ -17,7 +17,7 @@ Apache ab安装方法：
 
 下面开始做实验：
 1. 模拟秒杀的业务方法如下：
-```
+```java
 @Override
     public void orderProductMockDiffUser(String productId)
     {
@@ -45,7 +45,7 @@ Apache ab安装方法：
     }
 ```
 Controller方法如下：
-```
+```java
 @GetMapping("/order/{productId}")
     public String skill(@PathVariable String productId)throws Exception
     {
@@ -69,7 +69,7 @@ ab -n 1000 -c 500 http://127.0.0.1:8080/sell/skill/order/123456
     * 只适合单点的情况。只能跑在单机上。  
     
     方法2：解决思路，保证下面一段代码单线程访问。
-```
+```java
 int stockNum = stock.get(productId);
         if(stockNum == 0) {
             throw new SellException(100,"活动结束");
@@ -90,7 +90,7 @@ int stockNum = stock.get(productId);
 
    * 加锁逻辑（很难理解，多看视频，有非常细致的讲解）
     
-```
+```java
 /**
      * 加锁
      * @param key
@@ -117,7 +117,7 @@ int stockNum = stock.get(productId);
     }
 ```
    * 解锁逻辑    
-```
+```java
     public void unlock(String key, String value) {
         try {
             String currentValue = redisTemplate.opsForValue().get(key);
@@ -130,7 +130,7 @@ int stockNum = stock.get(productId);
     }
 ```
 最终秒杀的业务方法如下：
-```
+```java
 @Override
     public void orderProductMockDiffUser(String productId)
     {
@@ -172,7 +172,7 @@ int stockNum = stock.get(productId);
 
 秒杀实验中，redis分布式锁解决方案的完整代码。
 
-```
+```java
 package com.imooc.controller;
 
 import com.imooc.service.SecKillService;
@@ -224,7 +224,7 @@ public class SecKillController {
 
 ```
 
-```
+```java
 package com.imooc.service.impl;
 
 import com.imooc.exception.SellException;
@@ -316,7 +316,7 @@ public class SecKillServiceImpl implements SecKillService {
 
 ```
 
-```
+```java
 package com.imooc.service;
 
 import lombok.extern.slf4j.Slf4j;
