@@ -18,7 +18,7 @@ Apache ab安装方法：
 下面开始做实验：
 1. 模拟秒杀的业务方法如下：
 ```java
-@Override
+    @Override
     public void orderProductMockDiffUser(String productId)
     {
         //加锁
@@ -70,7 +70,7 @@ ab -n 1000 -c 500 http://127.0.0.1:8080/sell/skill/order/123456
     
     方法2：解决思路，保证下面一段代码单线程访问。
 ```java
-int stockNum = stock.get(productId);
+        int stockNum = stock.get(productId);
         if(stockNum == 0) {
             throw new SellException(100,"活动结束");
         }else {
@@ -91,7 +91,7 @@ int stockNum = stock.get(productId);
    * 加锁逻辑（很难理解，多看视频，有非常细致的讲解）
     
 ```java
-/**
+    /**
      * 加锁
      * @param key
      * @param value 当前时间+超时时间
@@ -131,7 +131,7 @@ int stockNum = stock.get(productId);
 ```
 最终秒杀的业务方法如下：
 ```java
-@Override
+    @Override
     public void orderProductMockDiffUser(String productId)
     {
         //加锁
@@ -185,10 +185,6 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-/**
- * Created by 廖师兄
- * 2017-08-06 23:16
- */
 @RestController
 @RequestMapping("/skill")
 @Slf4j
@@ -239,10 +235,6 @@ import org.springframework.stereotype.Service;
 import java.util.HashMap;
 import java.util.Map;
 
-/**
- * Created by 廖师兄
- * 2017-08-06 23:18
- */
 @Service
 public class SecKillServiceImpl implements SecKillService {
 
@@ -327,10 +319,7 @@ import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.stereotype.Component;
 import org.springframework.util.StringUtils;
 
-/**
- * Created by 廖师兄
- * 2017-08-07 23:55
- */
+
 @Component
 @Slf4j
 public class RedisLock {
