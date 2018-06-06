@@ -87,7 +87,7 @@ IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里�
 |Shift+滚轮前后滚动|当前文件横向滚动|
 |Ctrl+`|Color theme,code style theme,key map等的切换|
 
-Win10系统下，Ctrl+Alt+上/下/左/右快捷键都被占用，可以改变IDEA的快捷键，本文开头已介绍，因为windwo的这些快捷键不常用，我们可以改变winow的这些快捷键。    
+Win10系统下，Ctrl+Alt+上/下/左/右快捷键都被占用，我们可以改变IDEA的快捷键，本文开头已介绍。但因为window的这些快捷键不常用，我们可以改变winow系统的这些快捷键，来避免冲突。    
 解决办法，按Ctrl+Alt+F12,显示如下界面：   
 ![](https://github.com/sqmax/springboot-project/blob/blog/pic/17.PNG)
 点击【选项和支持】，在快【捷键管理器】列表可以看到这些被占用的快捷键，我们可以禁用这些快捷键，也可以重设。
