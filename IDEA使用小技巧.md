@@ -1,4 +1,5 @@
-IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里输入keymap,弹出快捷键列表，鼠标点击右侧的搜索图标，就会弹出一个Find Shoutcut搜索框，输入一个快捷键，就会找到该快捷键对应的功能。
+IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里输入keymap,弹出快捷键列表。     
+可以在左侧搜索栏里输入功能，查看其快捷键。也可以鼠标点击右侧的搜索图标，就会弹出一个Find Shoutcut搜索框，输入一个快捷键，就会找到该快捷键对应的功能。
 ![](https://github.com/sqmax/springboot-project/blob/blog/pic/18.PNG)
 
 下面是本项目中用到的以及我觉得比较常用功能的快捷键。
