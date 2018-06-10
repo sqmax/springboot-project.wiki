@@ -1,7 +1,8 @@
 目录     
 * [REST,RESTful API是什么](https://github.com/sqmax/springboot-project/wiki/REST,RESTfulAPI%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)         
 * [日志的使用](https://github.com/sqmax/springboot-project/wiki/%E6%97%A5%E5%BF%97%E7%9A%84%E4%BD%BF%E7%94%A8)        
-* [IDEA使用小技巧](https://github.com/sqmax/springboot-project/wiki/IDEA%E4%BD%BF%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)      
+* [IDEA使用小技巧](https://github.com/sqmax/springboot-project/wiki/IDEA%E4%BD%BF%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)  * [Spring Data JPA（一）](https://github.com/sqmax/springboot-project/wiki/Spring-Data-JPA%EF%BC%88%E4%B8%80%EF%BC%89)      
+* [Spring Data JPA（二）](https://github.com/sqmax/springboot-project/wiki/Spring-Data-JPA%EF%BC%88%E4%BA%8C%EF%BC%89)      
 * [Git操作](https://github.com/sqmax/springboot-project/wiki/Git%E6%93%8D%E4%BD%9C)       
 * [微信网页授权](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E7%BD%91%E9%A1%B5%E6%8E%88%E6%9D%83)   
 * [微信支付](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98)        
