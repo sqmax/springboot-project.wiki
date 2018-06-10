@@ -1,5 +1,5 @@
 目录     
-* [REST,RESTful API是什么](https://github.com/sqmax/springboot-project/wiki/REST,RESTfulAPI%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)         
+* [REST,RESTful API](https://github.com/sqmax/springboot-project/wiki/REST,RESTfulAPI%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)         
 * [日志的使用](https://github.com/sqmax/springboot-project/wiki/%E6%97%A5%E5%BF%97%E7%9A%84%E4%BD%BF%E7%94%A8)        
 * [IDEA使用小技巧](https://github.com/sqmax/springboot-project/wiki/IDEA%E4%BD%BF%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)  
       
