@@ -1,6 +1,6 @@
 在Spring Boot中使用JPA，需要引入如下依赖：
 
-```
+```xml
 <dependency>
 	<groupId>org.springframework.boot</groupId>
 	<artifactId>spring-boot-starter-data-jpa</artifactId>
