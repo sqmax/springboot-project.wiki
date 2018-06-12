@@ -1,6 +1,16 @@
 IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里输入keymap,弹出快捷键列表。     
 可以在搜索栏里输入功能，查看其快捷键。也可以鼠标点击右侧的搜索图标，就会弹出一个Find Shoutcut搜索框，输入一个快捷键，就会找到该快捷键对应的功能。
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/18.PNG)
+![](https://github.com/sqmax/springboot-project/blob/blog/pic/18.PNG)      
+
+### 在IDEA里查看API文档
+方法1： 鼠标放在想要查看稳当的的代码处，Ctrl+Q即可弹出。
+
+方法2：
+上面是手动使用快捷键查看，下面设置一下，当鼠标放在所选代码处，可以自动弹出API文档框。
+File->Settings->Editor->General，在右侧有Other栏，下面有`Show quick documentation on mouse move`单选框，选中即可。后面还有延时时长，可以自己设置。
+
+### 快捷键文档
+Help->Keymap Reference，可以打开一个pdf文档，里面有IDEA快捷键汇总。
 
 下面是本项目中用到的以及我觉得比较常用功能的快捷键。
 
