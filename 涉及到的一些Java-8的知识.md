@@ -36,7 +36,7 @@ interface MyFunInterface {
 }
 ```
 
-我们还可以使用@FunctionalInterface注解函数式接口，使用该注解后，该接口就不能定义多于一个抽象方法。
+我们还可以使用@FunctionalInterface注解函数式接口，使用该注解后，该接口就只能定义一个抽象方法。
 
 ## lambda表达式
 
@@ -54,7 +54,7 @@ public class MyTest {
 
 ## 方法引用和构造器引用
 
-lambda还是我之前还是比较常用，觉得很简洁。还有比lambda表达式更简洁的写法，那就是方法引用，先上代码：
+lambda表达式还是我之前还是比较常用，觉得很简洁。不过还有比lambda表达式更简洁的写法，那就是方法引用，先上代码：
 
 ```java
 //1.上面个lambda可以用：引用类方法简化
@@ -69,7 +69,7 @@ int len1=lengthCal.test("hello");
 | 种类 | 使用方式   |
 | :---   | :-----  |
 | 引用类方法    | 类名::类方法 | 
-| 引用类的实例方法 | 特定对象::实例方法 |
+| 引用类的实例方法 | 类名::实例方法 |
 | 引用特定对象的实例方法 | 特定对象::实例方法 |
 |引用构造器|类名::new|
 
@@ -96,14 +96,14 @@ interface MyFunInterface2{
 public class MyTest {
    public static void main(String[] args) {
 
-       //下面是对4种方式的举例
-
-       MyFunInterface lengthCal = s -> s.length();
-       int len=lengthCal.test("hello");
-        //1.上面个lambda可以用：引用类方法简化
-       MyFunInterface lenCal1=String::length;
-       int len1=lengthCal.test("hello");
-       System.out.println(len);
+       //下面是对4中方式的举例
+       
+       MyFunInterface intValConvertor=from->Integer.valueOf(from);
+       int intVal = intValConvertor.test("2018");
+       //1.上面个lambda可以用：引用类方法简化
+       MyFunInterface intValConvertor1=Integer::valueOf;
+       intVal=intValConvertor1.test("2018");
+       System.out.println(intVal);
 
        MyFunInterface1 subStrUtil=(a, b, c)->a.substring(b,c);
        String sub=subStrUtil.subStr("hello world",2,4);
@@ -136,7 +136,7 @@ public class MyTest {
 
 本文的开头`productInfoList.stream()`返回一个Stream对象，下面挑选stream中一个典型的方法分析一下使用方式。
 
-* 首先是map方法。
+* 下面是map方法。
 
 ```java
  /**
