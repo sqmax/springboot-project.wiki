@@ -58,7 +58,7 @@ lambda表达式还是我之前还是比较常用，觉得很简洁。不过还�
 
 ```java
 //1.上面个lambda可以用：引用类方法简化
-MyFunInterface lenCal1=String::length;
+MyFunInterface lengthCal1=String::length;
 int len1=lengthCal.test("hello");
 ```
 
