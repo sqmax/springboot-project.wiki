@@ -19,7 +19,7 @@ ad87d1ce6a496ea0f59f6b994b8b00b1c92ea2c8	not-for-merge	branch 'gh-pages' of http
 
 通常的用法：
 
-```java
+```
 //方法一
 $ git fetch origin master //从远程的origin仓库的master分支下载代码到本地的origin master
 
