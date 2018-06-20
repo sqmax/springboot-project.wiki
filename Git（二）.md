@@ -21,11 +21,9 @@ ad87d1ce6a496ea0f59f6b994b8b00b1c92ea2c8	not-for-merge	branch 'gh-pages' of http
 
 ```
 //方法一
-$ git fetch origin master //从远程的origin仓库的master分支下载代码到本地的origin master
+$ git fetch origin master //从远程的origin仓库的master分支下载代码到本地的origin/master
 
-$ git log -p master.. origin/master //比较本地的仓库和远程仓库的区别
-
-$ git merge origin/master //把远程下载下来的代码合并到本地仓库，远程的和本地的合并
+$ git merge origin/master //把远程下载下来的代码合并到本地仓库
 
 //方法二
 $ git fetch origin master:temp //从远程的origin仓库的master分支下载到本地并新建一个分支temp
