@@ -153,3 +153,5 @@ HEAD默认值想最新提交的，我们可以用`git reset`改变HEAD的指向�
 详细的git入门教程参见:[廖雪峰Git教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000/0013743862006503a1c5bf5a783434581661a3cc2084efa000)
 [菜鸟教程](http://www.runoob.com/git/git-workspace-index-repo.html)
 
+-------------------
+补充：后来看到git的官方文档，发现介绍的更详细，对命令的介绍也更深入，以[git-reset](https://git-scm.com/docs/git-reset)为例。
