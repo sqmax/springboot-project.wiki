@@ -6,7 +6,7 @@
 git pull
 git reset --hard origin/master
 git pull
-``
+```
 这样就会把服务器的最新代码获取了下来。
 3. 再把本地备份的代码复制进去。
 这时再进行commit,push操作就行了。
