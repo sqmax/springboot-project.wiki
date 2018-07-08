@@ -12,7 +12,7 @@ Apache ab安装方法：
 这里有一篇详细的安装方法：[https://blog.csdn.net/ahaaaaa/article/details/51514175](https://blog.csdn.net/ahaaaaa/article/details/51514175)
 
 注意：   
-* 最好解压到根目录下，我开始解压到Download目录下，运行：`httpd.exe`命令就出错了。
+* 最好解压到磁盘根目录下，我开始解压到Download目录下，运行：`httpd.exe`命令就出错了。
 * 解压后的根目录下有个说明文档`readme_first.html`，里面有介绍方式。
 
 下面开始做实验：
