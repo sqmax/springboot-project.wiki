@@ -62,7 +62,7 @@ MyFunInterface lengthCal1=String::length;
 int len1=lengthCal.test("hello");
 ```
 
-以上是是使用方法引用来简化lambda表达式。如果lambda表达式的方法体只有一个方法调用可以使用方法引用来简化lambda表达式。
+以上是使用方法引用来简化lambda表达式。如果lambda表达式的方法体只有一个方法调用，可以使用方法引用来简化lambda表达式。
 
 下面对几种方法引用的方式总结：
 
