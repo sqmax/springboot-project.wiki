@@ -132,7 +132,7 @@ public class MyTest {
 
 ##  使用Stream来操作集合
 
-现在主要讲解流中和集合操作相关的的操作。
+现在主要讲解流中和集合操作相关的的知识。
 
 本文的开头`productInfoList.stream()`返回一个Stream对象，下面挑选stream中一个典型的方法分析一下使用方式。
 
