@@ -46,7 +46,7 @@ public interface CrudRepository<T, ID extends Serializable>
 }
 ```
 
-它定义了一些CRUD方法，所以继承自的类可以直接获得这些对数据库操作的CRUD方法。
+它定义了一些CRUD方法，所以继承它的类可以直接获得这些对数据库操作的CRUD方法。
 
 从图中还可以看到JpaRepository继承自PagingAndSortingRepository，它是一个Spring Data JPA中实现分页的接口，它的定义如下：
 
