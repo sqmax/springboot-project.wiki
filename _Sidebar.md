@@ -11,6 +11,7 @@
      
 * [微信网页授权](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E7%BD%91%E9%A1%B5%E6%8E%88%E6%9D%83)   
 * [微信支付](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98)        
+* [微信退款](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E9%80%80%E6%AC%BE)
 * [网站应用使用微信扫码登陆](https://github.com/sqmax/springboot-project/wiki/%E7%BD%91%E7%AB%99%E5%BA%94%E7%94%A8%E4%BD%BF%E7%94%A8%E5%BE%AE%E4%BF%A1%E6%89%AB%E7%A0%81%E7%99%BB%E5%BD%95)    
 * [用户的登录和登出](https://github.com/sqmax/springboot-project/wiki/%E7%94%A8%E6%88%B7%E7%9A%84%E7%99%BB%E5%BD%95%E5%92%8C%E7%99%BB%E5%87%BA)     
 * [微信模板消息发送](https://github.com/sqmax/springboot-project/wiki/%E5%BE%AE%E4%BF%A1%E6%A8%A1%E6%9D%BF%E6%B6%88%E6%81%AF%E5%8F%91%E9%80%81)       
