@@ -16,7 +16,7 @@ DELETE  用来删除资源
 Spring中也有Restful请求相关的注解`@RestController`，它是Spring4.0新添加的，是`@Controller`，`@ResponseBody`的组合注解。
 该注解用于controller上，该注解下的方法返回的数据都是json格式的字符串，可直接响应给客户端，也可用于前后端分离的项目（返回的json格式数据可以填充到前端界面中）。
 
-```
+```java
 @RestController
 @RequestMapping("/buyer/product")
 public class BuyerProductController {
@@ -76,7 +76,7 @@ public class BuyerProductController {
 }
 ```
 上面ResultVO的定义如下：
-```
+```java
 @Data
 //@JsonInclude(JsonInclude.Include.NON_NULL)
 public class ResultVO<T> implements Serializable{
