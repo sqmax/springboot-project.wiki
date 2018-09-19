@@ -13,8 +13,96 @@ DELETE  用来删除资源
 
 ### 结合本项目做具体阐述
 
-以上是归纳。下面将结合本项目的具体情况做具体介绍。    
-未完待续........  :horse_racing:    
+Spring中也有Restful请求相关的注解`@RestController`，它是Spring4.0新添加的，是`@Controller`，`@ResponseBody`的组合注解。
+该注解用于controller上，该注解下的方法返回的数据都是json格式的字符串，可直接响应给客户端，也可用于前后端分离的项目（返回的json格式数据可以填充到前端界面中）。
+
+```
+@RestController
+@RequestMapping("/buyer/product")
+public class BuyerProductController {
+
+    @Autowired
+    private ProductService productService;
+
+    @Autowired
+    private CategoryService categoryService;
+
+    @GetMapping("/list")
+    @Cacheable(cacheNames = "product",key = "123",unless = "#result.getCode()!=0")
+    public ResultVO list(){
+
+        //1.查询所有的上架的商品
+        List<ProductInfo> productInfoList=productService.findUpAll();
+
+        //2.查询在架商品所属类目（一次性查询）
+//        List<Integer> categoryTypeList=new ArrayList<>();
+//        //传统方法
+//        for(ProductInfo productInfo: productInfoList){
+//            categoryTypeList.add(productInfo.getCategoryType());
+//        }
+        //精简方法lamba表达式
+        List<Integer> categoryTypeList=productInfoList.stream()
+                .map(e->e.getCategoryType()).collect(Collectors.toList());
+
+        List<ProductCategory> productCategoryList=categoryService.findByCategoryTypeIn(categoryTypeList);
+
+        //3. 数据拼装
+        List<ProductVO> productVOList=new ArrayList<>();
+        for(ProductCategory productCategory: productCategoryList){
+            ProductVO productVO=new ProductVO();
+            productVO.setCategoryName(productCategory.getCategoryName());
+            productVO.setCategoryType(productCategory.getCategoryType());
+
+            List<ProductInfoVO> productInfoVOList=new ArrayList<>();
+            for(ProductInfo productInfo: productInfoList){
+                if(productInfo.getCategoryType().equals(productCategory.getCategoryType())){
+                    ProductInfoVO productInfoVO=new ProductInfoVO();
+                    BeanUtils.copyProperties(productInfo,productInfoVO);
+                    productInfoVOList.add(productInfoVO);
+                }
+            }
+            productVO.setProductInfoVOList(productInfoVOList);
+            productVOList.add(productVO);
+        }
+
+//        ResultVO resultVO=new ResultVO();
+//        resultVO.setData(productVOList);
+//        resultVO.setCode(0);
+//        resultVO.setMsg("成功");
+        ResultVO resultVO=ResultVOUtil.success(productVOList);
+        return resultVO;
+    }
+
+}
+```
+上面ResultVO的定义如下：
+```
+@Data
+//@JsonInclude(JsonInclude.Include.NON_NULL)
+public class ResultVO<T> implements Serializable{
+
+    private static final long serialVersionUID = 3068837394742385883L;
+    /**错误码**/
+    private Integer code;
+
+    /**提示信息**/
+    private String msg;
+
+    /**具体内容**/
+    private T data;
+}
+```
+
+对于上面商品列表的接口，`http://127.0.0.1:8080/sell/buyer/order/list?openid=abcabcvc`。
+
+首先，我们用浏览器访问，会返回如下的json数据：
+
+![](http://p91462zt8.bkt.clouddn.com/rest1.PNG)
+
+使用前端界面访问，就会得到如下画面：
+![](http://p91462zt8.bkt.clouddn.com/rest2.PNG)
+
+所以对于前后端分离的项目，前后端人员可以共同协商写一份API文档（包含访问接口，和返回数据格式），然后后端人员，就会根据根据接口进行开发，并按API文档要求返回指定格式的数据。 
 
 --------------------  
 详情参考：   
