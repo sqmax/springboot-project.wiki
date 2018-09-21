@@ -1,6 +1,6 @@
 IDEA有强大的快捷键，我们可以File->Settings,在Settings搜索框里输入keymap,弹出快捷键列表。     
 可以在搜索栏里输入功能，查看其快捷键。也可以鼠标点击右侧的搜索图标，就会弹出一个Find Shoutcut搜索框，输入一个快捷键，就会找到该快捷键对应的功能。
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/18.PNG)      
+![](http://p91462zt8.bkt.clouddn.com/18.PNG)      
 
 ### 在IDEA里查看API文档
 方法1： 鼠标放在想要查看稳当的的代码处，Ctrl+Q即可弹出。
@@ -100,7 +100,7 @@ Help->Keymap Reference，可以打开一个pdf文档，里面有IDEA快捷键汇
 
 Win10系统下，Ctrl+Alt+上/下/左/右快捷键都被占用，我们可以改变IDEA的快捷键，本文开头已介绍。但因为window的这些快捷键不常用，我们可以改变winow系统的这些快捷键，来避免冲突。    
 解决办法，按Ctrl+Alt+F12,显示如下界面：   
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/17.PNG)
+![](http://p91462zt8.bkt.clouddn.com/17.PNG)
 点击【选项和支持】，在快【捷键管理器】列表可以看到这些被占用的快捷键，我们可以禁用这些快捷键，也可以重设。
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/16.PNG)
+![](http://p91462zt8.bkt.clouddn.com/16.PNG)
 
