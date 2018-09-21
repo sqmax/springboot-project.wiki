@@ -12,7 +12,7 @@
 
 * 答：`git checkout -b 5-4 5-4`这个命令中第一个5-4是指一个新的分支，第二个5-4是指当前分支的5-4标签，这个命令的意义是，在当前分支的5-4标签处新建一个新的分支5-4，并切换到5-4分支上去，并且这时HEAD是指向5-4分支的5-4标签对应的提交上。      
 下面用一系列命令说明了这个过程。（为了便于演示，我之前已经在上面三次提交上分别打了one,two,three三个标签）     
-![](https://github.com/sqmax/springboot-project/blob/blog/blog/pic/3.png)      
+![](http://p91462zt8.bkt.clouddn.com/3.png)      
 
 `git checkout 5-4`,这个命令就非常常见了，就是切换分支，比如如果我这时在dev分支上，使用`git checkout 5-4`就是从`dev`分支切换到已经存在的`5-4`分支上。
 还有我们常见的`git checkout -b dev`,如果这时处于`master`分支上，这个命令的意思就是，从master分支的`HEAD`指向处创建一个新的分支`dev`，并切换到该分支上。    
@@ -31,7 +31,7 @@
 `git diff --staged` #查看版本库和缓存区的区别     
 
 下面这个图展示了工作区、版本库中的暂存区和版本库之间的关系：  
-![](https://github.com/sqmax/springboot-project/blob/blog/blog/pic/pic.png)
+![](http://p91462zt8.bkt.clouddn.com/pic.png)
 
 图中左侧为工作区，右侧为版本库。在版本库中标记为 "index" 的区域是暂存区（stage, index），标记为 "master" 的是 master 分支所代表的目录树。
 图中我们可以看出此时 "HEAD" 实际是指向 master 分支的一个"游标"。所以图示的命令中出现 HEAD 的地方可以用 master 来替换。
@@ -56,7 +56,7 @@
 
 上面是为了说明工作区、缓存区、版本库的概念，作了简化，针对只有一个master分支而言，实际上HEAD指向当前活动分支的当前活动版本，比如我的项目有两个分支dev,master,我现在`git checkout dev`到dev分支上，然后dev分支有3次提交（按提交顺序记commitid分别为c1,c2,c3），这时我当前版本就是commitid为最新提交的c3,所以HEAD就指向c3,当我用`git reset --hard c1`命令回到第一次提交的版本时，这时HEAD就指向c1。    
 HEAD默认值想最新提交的，我们可以用`git reset`改变HEAD的指向，来指向曾经的提交，我们不要随便改变HEAD的指向，因为很多命令都是以HEAD的指向为参考标准的，例如下面的`git log`(注意我对`git log`起了别名`git lg`,并进行了格式化)。     
-![](https://github.com/sqmax/springboot-project/blob/blog/blog/pic/6.png)
+![](http://p91462zt8.bkt.clouddn.com/6.png)
 
 下面是一些相关的命令：   
 `git show HEAD` #查看HEAD指向的版本库的信息      
@@ -148,7 +148,7 @@ HEAD默认值想最新提交的，我们可以用`git reset`改变HEAD的指向�
 我们可以为这个长命令它起个别名       
 `git config --global alias.lg "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative"`    
 下面格式化后的日志看起来是不是清爽很多。        
-![](https://github.com/sqmax/springboot-project/blob/blog/blog/pic/4.PNG)
+![](http://p91462zt8.bkt.clouddn.com/4.PNG)
 
 
 
