@@ -195,9 +195,9 @@ public class WebSocket {
 最后我们来测试一下代码。
 
 我们用Postman这个工具代替前端微信点餐，向指定url发送一个如下的post请求。               
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/12.PNG)
+![](http://p91462zt8.bkt.clouddn.com/12.PNG)
 在前端的商家管理界面可以看到如下的效果：            
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/11.PNG)
+![](http://p91462zt8.bkt.clouddn.com/11.PNG)
 
 
 
