@@ -31,9 +31,9 @@ session这个很常见：
 从上面的分析中，我们可以看到的是，无论是sessionId还是token，他们一定是全局唯一的，一个用户一个标识，他的本质就是一个key，很显然，这个key对应的用户信息就是value，无论key还是value，一方面要保持不住，我们就可能分辨不出这个用户的身份，获取不到这个用户的信息了。比如依赖sessionId的时候，如果用户禁用了cookie，那么就可能造成系统不断地让他重新登陆，那value一方，为什么说有可能保持不住呢，这就是我们要说的分布式系统Session问题。                       
 
 我们先假设一下下面是我们应用最开始时候的应用架构。      
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/39.PNG)              
+![](http://p91462zt8.bkt.clouddn.com/39.PNG)              
 前面来自用户的请求，通过Nginx到达Tomcat,Tomcat上面部署了我们的一个应用，这个时候，Session是保存在这个Tomcat应用的内存里面的，后来，我们的事业发展的非常的顺利，用户增长的特别快，这个时候，一个Tomcat扛不住了，怎么办，加机器呗。          
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/40.PNG)          
+![](http://p91462zt8.bkt.clouddn.com/40.PNG)          
 这样我们就又加了两台服务器，那么问题来了，这两台加上去之后，程序怎么放呢，其实有两种方法，一种是水平扩展，一种是垂直扩展，更复杂的时候，你可以水平加垂直同时做。              
 水平扩展，现在我加了两台，称他为A1和A2吧，加入A1和A2都是从A复制过来的，那A1跟A2就完全是一样的，这种做法，就是我们前面说所的你做了一个集群。          
 
@@ -43,5 +43,5 @@ session这个很常见：
 
 真正通用的方案是，我们需要一个专门的服务去保存session信息，而其他服务需要session的时候，都去找他要。               
 这个服务通常是用redis集群或者主从复制去做的，当然我们开发测试的时候，用个单机版的就行了。          
-![](https://github.com/sqmax/springboot-project/blob/blog/pic/41.PNG)              
+![](http://p91462zt8.bkt.clouddn.com/41.PNG)              
 这样的话，无论是水平扩展还是垂直扩展，用户都能够通过用户的唯一标识来找到这个用户对应的信息，从而进行后续操作，登陆的时候设置好key，保存好这个用户的信息对应的value，登出的时候让value失效就行了。           
