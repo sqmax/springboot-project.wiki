@@ -143,7 +143,7 @@ public class ProductServiceImpl implements ProductService {
 }
 ```
 注解`@Cacheable`的参数key的值可以为SpEL表达式，还可以有condition参数,unless参数，表示缓存的条件。
-```
+```java
 @Cacheable(cacheNames="product",key="#sellerId,condition="#sellerId.length()>3，unless="#result.getCode()!=0")
 public ResultVO list(@RequestParam("sellerId") String sellerId){
 ......
