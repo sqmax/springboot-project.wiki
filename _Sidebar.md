@@ -22,6 +22,9 @@
 * 分布式系统下的Session     
    * [分布式系统下Session管理不同方式的比较](https://github.com/sqmax/springboot-project/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8BSession%E7%AE%A1%E7%90%86)    
    * [本项目对集中式管理Session的探讨](https://github.com/sqmax/springboot-project/wiki/%E6%9C%AC%E9%A1%B9%E7%9B%AE%E5%AF%B9%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8BSession%E7%9A%84%E6%8E%A2%E8%AE%A8)       
-* [Redis实现缓存](https://github.com/sqmax/springboot-project/wiki/Redis%E5%AE%9E%E7%8E%B0%E7%BC%93%E5%AD%98)  
+* 缓存
+   * [使用Spring 缓存机制整合Redis](https://github.com/sqmax/springboot-project/wiki/%E4%BD%BF%E7%94%A8Spring%E7%BC%93%E5%AD%98%E6%9C%BA%E5%88%B6%E6%95%B4%E5%90%88Redis)
+   * [Spring Boot中Redis实现缓存](https://github.com/sqmax/springboot-project/wiki/Spring-Boot%E4%B8%AD%E4%BD%BF%E7%94%A8Redis%E5%AE%9E%E7%8E%B0%E7%BC%93%E5%AD%98)          
+
 
         
