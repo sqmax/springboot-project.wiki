@@ -71,7 +71,7 @@ public class SellerAuthorizeAspect {
 ```java
 public class SellerAuthorizeException extends RuntimeException {}
 ```
-之后我们需要定义一个对这个异常的处理器SellerExceptionHandler,当扑获到这个异常，说明用户没有登陆，那就重新调到登陆界面（访问处理登陆的Controller）。
+之后我们需要定义一个对这个异常的处理器SellerExceptionHandler,当扑获到这个异常，说明用户没有登陆，那就重新跳到登陆界面（访问处理登陆的Controller）。
 ```java
 @ControllerAdvice
 public class SellerExceptionHandler {
