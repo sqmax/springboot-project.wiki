@@ -1,4 +1,4 @@
->补充：[git官方文档](https://git-scm.com/docs)
+>补充：[git命令官方文档](https://git-scm.com/docs)
 
 ## 问题：视频中老师用到`git reset HEAD`命令，什么意思
 ## 问题：视频中老师用了这个命令：`git checkout -b 5-4 5-4` ，`git checkout 5-4`,什么意思?
