@@ -97,10 +97,10 @@ public class ResultVO<T> implements Serializable{
 
 首先，我们用浏览器访问，会返回如下的json数据：
 
-![](http://p91462zt8.bkt.clouddn.com/rest1.PNG)
+![](http://pirzg58k6.bkt.clouddn.com/rest1.PNG)
 
 使用前端界面访问，就会得到如下画面：
-![](http://p91462zt8.bkt.clouddn.com/rest2.PNG)
+![](http://pirzg58k6.bkt.clouddn.com/rest2.PNG)
 
 所以对于前后端分离的项目，前后端人员可以共同协商写一份API文档（包含访问接口，和返回数据格式），然后后端人员，就会根据根据接口进行开发，并按API文档要求返回指定格式的数据。 
 
