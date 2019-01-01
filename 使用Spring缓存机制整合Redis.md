@@ -1,6 +1,8 @@
 ## 使用Spring缓存机制整合Redis
-被缓存的类必须是序列化的，实现Serializable接口这样据可以通过Spring的序列化器，将其保存为对应的编码，缓存到Redis中，也可以通过Redis读回那些编码，反序列化为对应的Java对象。
-在Spring项目中它提供了接口CacheManager来定义缓存管理器，这样各个不同的缓存既可以实现它来提供管理器的功能了，而在spring-data-redis.jar包中实现CacheManager接口的则是RedisCacheManager，因此要定义RedisCacheManager的Bean，不过在此之前要先定义RedisTemplate。下面使用注解驱动RedisCacheManager定义。
+
+被缓存的类必须是序列化的，实现Serializable接口，这样就可以通过Spring的序列化器，将其保存为对应的编码，缓存到Redis中，也可以通过Redis读回那些编码，反序列化为对应的Java对象。
+
+在Spring项目中它提供了接口CacheManager来定义缓存管理器，这样各个不同的缓存即可以实现它来提供管理器的功能了，而在spring-data-redis.jar包中实现CacheManager接口的则是RedisCacheManager，因此要定义RedisCacheManager的Bean，不过在此之前要先定义RedisTemplate。下面使用注解驱动RedisCacheManager定义。
 ```java
 @Configuration
 @EnableCaching
@@ -54,7 +56,7 @@ public class RedisConfig {
 
 * @Cacheable：当缓存中有值，则返回缓存数据，否则访问方法得到数据。
 * @CachePut：表示无论如何都会执行方法，最后将方法的返回值在保存到缓存中,更新数据库数据的同时，也会同步更新缓存。
-* @CacheEvict主要是为了移除缓存中对应的键值对，主要对于那些删除的操作，在方法执行完成后移除对应的缓存。
+* @CacheEvict：主要是为了移除缓存中对应的键值对，主要对于那些删除的操作，在方法执行完成后移除对应的缓存。
 
 在我们的Spring Boot项目中上面的RedisCacheManager bean并没有显式地配置，只是在配置文件application.yml有如下的配置：
 ```yml
