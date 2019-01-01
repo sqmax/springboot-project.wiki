@@ -5,7 +5,8 @@
 * 更新：应用程序把数据存到数据库中，再放回缓存里面去。
 
 基于注解实现缓存主要有一下三个注解：    
-`@Cacheable,@CachePut,@CacheEvict`                
+`@Cacheable,@CachePut,@CacheEvict`    
+           
 使用缓存时，注意被缓存的对象必须是可序列化的。   
 
 下面介绍使用注解实现Redis缓存的的具体过程。
@@ -19,7 +20,7 @@ public class SellApplication {
 	}
 }
 ```
-2. 在需要缓存的返回给前端数据的Controller方法上`@Cacheable`注解，第一次访问该注解的下的方法时，数据会被缓存，下次在访问该接口是直接从缓存中读取。
+2. 在需要缓存的返回给前端数据的Controller方法上`@Cacheable`注解，第一次访问该注解的下的方法时，数据会被缓存，下次再访问该接口时就会直接从缓存中读取。
 ```java
     @GetMapping("/list")
     @Cacheable(cacheNames = "product",key = "123")
@@ -67,7 +68,7 @@ public class SellApplication {
         return resultVO;
     }
 ```
-3. 修改该数据的方法上需要加上`@CachePut(cacheNames = "product",key = "123")`注解,每次访问该注解下的方法，返回的数据会被写入redis当中，数据必须是可序列化的。但有时我们的方法返回的不是自定义类型，这时我们可以用`@CacheEvict(cacheNames="product",key="123)`注解，访问该注解下的方法之后，redis会把缓存的数据清除掉。如下面修改商品信息的方法必须用`@CacheEvict(cacheNames="product",key="123)`注解。
+3. 修改该数据的方法上需要加上```@CachePut(cacheNames = "product",key = "123")````注解,每次访问该注解下的方法，返回的数据会被写入redis当中，数据必须是可序列化的。但有时我们的方法返回的不是自定义类型，这时我们可以用`@CacheEvict(cacheNames="product",key="123)`注解，访问该注解下的方法之后，redis会把缓存的数据清除掉。如下面修改商品信息的方法必须用`@CacheEvict(cacheNames="product",key="123)`注解。
 ```java
 /**
      * 保存/更新
