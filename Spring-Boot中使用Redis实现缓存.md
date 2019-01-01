@@ -68,7 +68,7 @@ public class SellApplication {
         return resultVO;
     }
 ```
-3. 修改该数据的方法上需要加上```@CachePut(cacheNames = "product",key = "123")````注解,每次访问该注解下的方法，返回的数据会被写入redis当中，数据必须是可序列化的。但有时我们的方法返回的不是自定义类型，这时我们可以用`@CacheEvict(cacheNames="product",key="123)`注解，访问该注解下的方法之后，redis会把缓存的数据清除掉。如下面修改商品信息的方法必须用`@CacheEvict(cacheNames="product",key="123)`注解。
+3. 修改该数据的方法上需要加上`@CachePut(cacheNames = "product",key = "123")`注解，每次访问该注解下的方法，返回的数据会被写入redis当中，数据必须是可序列化的。但有时我们的方法返回的不是自定义类型，这时我们可以用`@CacheEvict(cacheNames="product",key="123)`注解，访问该注解下的方法之后，redis会把缓存的数据清除掉。如下面修改商品信息的方法必须用`@CacheEvict(cacheNames="product",key="123)`注解。
 ```java
 /**
      * 保存/更新
@@ -143,7 +143,7 @@ public class ProductServiceImpl implements ProductService {
     }
 }
 ```
-注解`@Cacheable`的参数key的值可以为SpEL表达式，还可以有condition参数,unless参数，表示缓存的条件。
+注解`@Cacheable`的参数key的值可以为SpEL表达式，还可以有condition参数、unless参数，表示缓存的条件。
 ```java
 @Cacheable(cacheNames="product",key="#sellerId,condition="#sellerId.length()>3，unless="#result.getCode()!=0")
 public ResultVO list(@RequestParam("sellerId") String sellerId){
