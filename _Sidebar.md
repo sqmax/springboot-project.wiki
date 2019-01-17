@@ -1,8 +1,7 @@
 目录     
 * [REST,RESTful API](https://github.com/sqmax/springboot-project/wiki/REST,RESTfulAPI%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)         
 * [日志的使用](https://github.com/sqmax/springboot-project/wiki/%E6%97%A5%E5%BF%97%E7%9A%84%E4%BD%BF%E7%94%A8)        
-* [IDEA使用小技巧](https://github.com/sqmax/springboot-project/wiki/IDEA%E4%BD%BF%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)  
- 
+
 * [涉及到的一些java 8的知识](https://github.com/sqmax/springboot-project/wiki/%E6%B6%89%E5%8F%8A%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9BJava-8%E7%9A%84%E7%9F%A5%E8%AF%86)
 * [Git](https://github.com/sqmax/springboot-project/wiki/Git%E6%93%8D%E4%BD%9C)    
 * [Git（二）](https://github.com/sqmax/springboot-project/wiki/Git%EF%BC%88%E4%BA%8C%EF%BC%89)              
