@@ -1,5 +1,5 @@
 目录     
-* [REST,RESTful API](https://github.com/sqmax/springboot-project/wiki/REST,RESTfulAPI%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)         
+* [REST,RESTful API](https://github.com/sqmax/springboot-project/wiki/REST%EF%BC%8CRESTfulAPI%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)         
 * [日志的使用](https://github.com/sqmax/springboot-project/wiki/%E6%97%A5%E5%BF%97%E7%9A%84%E4%BD%BF%E7%94%A8)        
 
 * [涉及到的一些java 8的知识](https://github.com/sqmax/springboot-project/wiki/%E6%B6%89%E5%8F%8A%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9BJava-8%E7%9A%84%E7%9F%A5%E8%AF%86)
